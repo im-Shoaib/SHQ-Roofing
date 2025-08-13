@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Gallery - SH Quality Roofing</title>
+  <link rel="icon" href="Assets/favicon.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/gallery.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="left-section">
+          <div class="logo">
+            <img src="Assets/logo.png" alt="Logo">
+          </div>
+      
+          <nav class="navbar" id="navbar">
+            <a href="index.html">Home</a>
+            <a href="about-us.html">About Us</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="services.html">Services</a>
+            <div class="button-wrapper-mobile">
+              <a href="tel:+17474996686"><button class="header-button-mobile-call">Call Now</button></a>
+              <a href="contact.html"><button class="header-button-mobile-contact">Contact</button></a>
+            </div>
+          </nav>
+        </div>
+      
+        <div class="button-wrapper">
+            <a href="tel:+17474996686"><button class="header-button">Call Now</button></a>
+            <a href="contact.html"><button class="header-button contact">Contact</button></a>
+          </div>
+          
+      
+        <div class="menu-icon" id="menu-icon">
+          <i class="fas fa-bars"></i>
+        </div>
+      </header>
+
+  <section class="gallery-hero">
+    <div class="hero-content">
+      <h1 data-aos="fade-down">Our Roofing Projects</h1>
+      <p data-aos="fade-down" data-aos-delay="100">Explore our completed roofing projects showcasing quality craftsmanship and attention to detail.</p>
+      <div class="hero-buttons" data-aos="fade-up" data-aos-delay="200">
+        <a href="tel:+17474996686"><button class="btn call-now">Get a Free Estimate</button></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery-controls">
+    <div class="container">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="residential">Residential</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+        <button class="filter-btn" data-filter="metal">Metal Roofing</button>
+        <button class="filter-btn" data-filter="shingle">Shingle Roofing</button>
+        <button class="filter-btn" data-filter="repair">Roof Repairs</button>
+      </div>
+      <div class="search-box">
+        <input type="text" placeholder="Search projects...">
+        <button><i class="fas fa-search"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects-gallery">
+    <div class="container">
+      <!-- Project 1 -->
+      <div class="project-card" data-category="residential shingle" data-aos="fade-up">
+        <div class="project-image">
+          <img src="Assets/roofing1.jpg" alt="Residential Shingle Roof">
+          <div class="project-overlay">
+            <h3>Modern Suburban Home</h3>
+            <p>Architectural shingle installation</p>
+            <button class="view-btn">View Project</button>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Maplewood Residence</h3>
+          <div class="project-meta">
+            <span><i class="fas fa-home"></i> Residential</span>
+            <span><i class="fas fa-calendar-alt"></i> Completed: 06/2023</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card" data-category="commercial metal" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-image">
+          <img src="Assets/roofing2.jpg" alt="Commercial Metal Roof">
+          <div class="project-overlay">
+            <h3>Office Complex</h3>
+            <p>Standing seam metal roof</p>
+            <button class="view-btn">View Project</button>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Downtown Business Center</h3>
+          <div class="project-meta">
+            <span><i class="fas fa-building"></i> Commercial</span>
+            <span><i class="fas fa-calendar-alt"></i> Completed: 03/2023</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card" data-category="residential shingle" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-image">
+          <img src="Assets/r3.jpg" alt="Residential Shingle Roof">
+          <div class="project-overlay">
+            <h3>Colonial Home</h3>
+            <p>Premium shingle replacement</p>
+            <button class="view-btn">View Project</button>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Heritage Neighborhood</h3>
+          <div class="project-meta">
+            <span><i class="fas fa-home"></i> Residential</span>
+            <span><i class="fas fa-calendar-alt"></i> Completed: 09/2022</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card" data-category="residential metal" data-aos="fade-up">
+        <div class="project-image">
+          <img src="Assets/r4.jpg" alt="Residential Metal Roof">
+          <div class="project-overlay">
+            <h3>Luxury Home</h3>
+            <p>Copper metal roofing</p>
+            <button class="view-btn">View Project</button>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Hillside Estate</h3>
+          <div class="project-meta">
+            <span><i class="fas fa-home"></i> Residential</span>
+            <span><i class="fas fa-calendar-alt"></i> Completed: 05/2023</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="project-card" data-category="commercial repair" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-image">
+          <img src="Assets/r5.jpg" alt="Commercial Roof Repair">
+          <div class="project-overlay">
+            <h3>Shopping Center</h3>
+            <p>Flat roof repair</p>
+            <button class="view-btn">View Project</button>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Valley Mall Complex</h3>
+          <div class="project-meta">
+            <span><i class="fas fa-building"></i> Commercial</span>
+            <span><i class="fas fa-tools"></i> Repair</span>
+            <span><i class="fas fa-calendar-alt"></i> Completed: 01/2023</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="project-card" data-category="residential repair" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-image">
+          <img src="Assets/r6.jpg" alt="Residential Roof Repair">
+          <div class="project-overlay">
+            <h3>Storm Damage Repair</h3>
+            <p>Complete roof restoration</p>
+            <button class="view-btn">View Project</button>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Lakeside Cottage</h3>
+          <div class="project-meta">
+            <span><i class="fas fa-home"></i> Residential</span>
+            <span><i class="fas fa-tools"></i> Repair</span>
+            <span><i class="fas fa-calendar-alt"></i> Completed: 11/2022</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 7 -->
+      <div class="project-card" data-category="commercial metal" data-aos="fade-up">
+        <div class="project-image">
+          <img src="Assets/r7.jpg" alt="Commercial Metal Roof">
+          <div class="project-overlay">
+            <h3>Industrial Facility</h3>
+            <p>Metal panel system</p>
+            <button class="view-btn">View Project</button>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Manufacturing Plant</h3>
+          <div class="project-meta">
+            <span><i class="fas fa-building"></i> Commercial</span>
+            <span><i class="fas fa-calendar-alt"></i> Completed: 08/2022</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 8 -->
+      <div class="project-card" data-category="residential shingle" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-image">
+          <img src="Assets/r8.jpg" alt="Residential Shingle Roof">
+          <div class="project-overlay">
+            <h3>Complete Roof Replacement</h3>
+            <p>Energy-efficient shingles</p>
+            <button class="view-btn">View Project</button>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Suburban Family Home</h3>
+          <div class="project-meta">
+            <span><i class="fas fa-home"></i> Residential</span>
+            <span><i class="fas fa-calendar-alt"></i> Completed: 04/2023</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 9 -->
+      <div class="project-card" data-category="commercial repair" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-image">
+          <img src="Assets/r10.jpg" alt="Commercial Roof Repair">
+          <div class="project-overlay">
+            <h3>Leak Repair</h3>
+            <p>Membrane roof restoration</p>
+            <button class="view-btn">View Project</button>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Office Building</h3>
+          <div class="project-meta">
+            <span><i class="fas fa-building"></i> Commercial</span>
+            <span><i class="fas fa-tools"></i> Repair</span>
+            <span><i class="fas fa-calendar-alt"></i> Completed: 02/2023</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 10 -->
+      <div class="project-card" data-category="residential metal" data-aos="fade-up">
+        <div class="project-image">
+          <img src="Assets/r9.jpg" alt="Residential Metal Roof">
+          <div class="project-overlay">
+            <h3>Modern Farmhouse</h3>
+            <p>Standing seam installation</p>
+            <button class="view-btn">View Project</button>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Countryside Retreat</h3>
+          <div class="project-meta">
+            <span><i class="fas fa-home"></i> Residential</span>
+            <span><i class="fas fa-calendar-alt"></i> Completed: 07/2023</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 11 -->
+      <div class="project-card" data-category="residential shingle" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-image">
+          <img src="Assets/r11.jpg" alt="Residential Shingle Roof">
+          <div class="project-overlay">
+            <h3>Full Roof Replacement</h3>
+            <p>Impact-resistant shingles</p>
+            <button class="view-btn">View Project</button>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Urban Townhouse</h3>
+          <div class="project-meta">
+            <span><i class="fas fa-home"></i> Residential</span>
+            <span><i class="fas fa-calendar-alt"></i> Completed: 12/2022</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 12 -->
+      <div class="project-card" data-category="commercial metal" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-image">
+          <img src="Assets/r12.jpg" alt="Commercial Metal Roof">
+          <div class="project-overlay">
+            <h3>Warehouse Facility</h3>
+            <p>Industrial metal roofing</p>
+            <button class="view-btn">View Project</button>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Distribution Center</h3>
+          <div class="project-meta">
+            <span><i class="fas fa-building"></i> Commercial</span>
+            <span><i class="fas fa-calendar-alt"></i> Completed: 10/2022</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery-cta">
+    <div class="container" data-aos="fade-up">
+      <h2>Ready to Start Your Roofing Project?</h2>
+      <p>Browse our gallery for inspiration, then contact us for a free consultation and estimate.</p>
+      <div class="cta-buttons">
+        <a href="tel:+17474996686"><button class="btn call-now">Call Now</button></a>
+        <a href="contact.html"><button class="btn quote">Get a Quote</button></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">
+      <img src="Assets/logo.png" alt="Logo">
+    </div>
+    
+    <div class="footer-nav">
+      <a href="about-us.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Get Quote</a>
+    </div>
+  
+    <div class="footer-socials">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <span class="close-lightbox">&times;</span>
+      <img src="" alt="" class="lightbox-image">
+      <div class="lightbox-caption">
+        <h3></h3>
+        <p></p>
+      </div>
+      <button class="lightbox-nav prev"><i class="fas fa-chevron-left"></i></button>
+      <button class="lightbox-nav next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+  // Initialize AOS animation library
+  AOS.init({
+    duration: 800,
+    easing: 'ease-in-out',
+    once: true
+  });
+
+  // Filter projects by category
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card');
+
+  filterButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      // Update active button
+      filterButtons.forEach(btn => btn.classList.remove('active'));
+      button.classList.add('active');
+      
+      const filterValue = button.dataset.filter;
+      
+      // Filter projects
+      projectCards.forEach(card => {
+        if (filterValue === 'all' || card.dataset.category.includes(filterValue)) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  // Search functionality
+  const searchBox = document.querySelector('.search-box input');
+  searchBox.addEventListener('keyup', () => {
+    const searchTerm = searchBox.value.toLowerCase();
+    
+    projectCards.forEach(card => {
+      const title = card.querySelector('h3').textContent.toLowerCase();
+      const category = card.dataset.category.toLowerCase();
+      
+      if (title.includes(searchTerm) || category.includes(searchTerm)) {
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+
+  // Lightbox functionality
+  const viewButtons = document.querySelectorAll('.view-btn');
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.querySelector('.lightbox-image');
+  const lightboxCaption = document.querySelector('.lightbox-caption h3');
+  const lightboxDesc = document.querySelector('.lightbox-caption p');
+  const closeLightbox = document.querySelector('.close-lightbox');
+  const prevBtn = document.querySelector('.lightbox-nav.prev');
+  const nextBtn = document.querySelector('.lightbox-nav.next');
+
+  let currentIndex = 0;
+  const projects = Array.from(projectCards);
+
+  // Open lightbox
+  viewButtons.forEach((button, index) => {
+    button.addEventListener('click', () => {
+      currentIndex = index;
+      updateLightbox();
+      lightbox.style.display = 'block';
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  // Close lightbox
+  closeLightbox.addEventListener('click', () => {
+    lightbox.style.display = 'none';
+    document.body.style.overflow = 'auto';
+  });
+
+  // Close when clicking outside content
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) {
+      lightbox.style.display = 'none';
+      document.body.style.overflow = 'auto';
+    }
+  });
+
+  // Navigation
+  prevBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex - 1 + projects.length) % projects.length;
+    updateLightbox();
+  });
+
+  nextBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex + 1) % projects.length;
+    updateLightbox();
+  });
+
+  // Keyboard navigation
+  document.addEventListener('keydown', (e) => {
+    if (lightbox.style.display === 'block') {
+      if (e.key === 'Escape') {
+        lightbox.style.display = 'none';
+        document.body.style.overflow = 'auto';
+      } else if (e.key === 'ArrowLeft') {
+        currentIndex = (currentIndex - 1 + projects.length) % projects.length;
+        updateLightbox();
+      } else if (e.key === 'ArrowRight') {
+        currentIndex = (currentIndex + 1) % projects.length;
+        updateLightbox();
+      }
+    }
+  });
+
+  function updateLightbox() {
+    const project = projects[currentIndex];
+    const imgSrc = project.querySelector('img').src;
+    const title = project.querySelector('h3').textContent;
+    const description = project.querySelector('.project-overlay p').textContent;
+
+    lightboxImg.src = imgSrc;
+    lightboxCaption.textContent = title;
+    lightboxDesc.textContent = description;
+  }
+
+  // Header scroll effect
+  window.addEventListener('scroll', () => {
+    const header = document.querySelector('.header');
+    if (window.scrollY > 50) {
+      header.classList.add('scrolled');
+    } else {
+      header.classList.remove('scrolled');
+    }
+  });
+});
+  </script>
+</body>
+</html>
